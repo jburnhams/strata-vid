@@ -51,7 +51,8 @@ describe('TransportControls', () => {
 
   it('changes the playback speed', () => {
     render(<TransportControls />);
-    fireEvent.change(screen.getByRole('combobox', { name: 'Playback speed' }), { target: { value: '2' } });
+    fireEvent.click(screen.getByRole('button', { name: /Playback speed$/ }));
+    fireEvent.click(screen.getByRole('option', { name: '2×' }));
     expect(useProjectStore.getState().playbackRate).toBe(2);
   });
 

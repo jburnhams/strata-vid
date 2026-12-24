@@ -91,10 +91,7 @@ describe('Dragging a library file onto the timeline', () => {
     screen.getByRole('button', { name: 'Drag run.mp4' }).focus();
     await user.keyboard('{Enter}');
     await waitFor(() => expect(useProjectStore.getState().draggedAssetId).toBe(run.id));
-    // The library's own file drop zone is the first target (strata-react's FileDropZone takes any
-    // drag; strata-react#291), so Tab moves on to the first lane.
-    await waitFor(() => expect(document.activeElement).toHaveAttribute('aria-label', 'Drag more files here'));
-    await user.keyboard('{Tab}');
+    // The library's file drop zone takes files only, so the first lane is the first target.
     await waitFor(() => expect(document.activeElement).toHaveAttribute('aria-label', 'Track 1'));
     await user.keyboard('{Enter}');
 

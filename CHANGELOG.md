@@ -13,6 +13,7 @@ a factual error. Work before 2026-11-12 is in the git history only.
 **Library rows drag onto the timeline from the keyboard** (branch `claude/project-thread-3drc3w`).
 This finishes Jonathan's choice to build the drag source in strata-react (#286, released in 1.3.1) instead of
 adding `react-aria` here.
+- Upgraded strata-react to 2.x (our own package; build and tests pass unchanged).
 - `package.json`, `package-lock.json`: `strata-react` ^1.3.1.
 - `src/components/LibraryPanel.tsx`: each row's select button is inside a `DragSource` with the file's id and
   name. The pointer still drags the whole row. From the keyboard, the grip "Drag <file>" picks the file up with

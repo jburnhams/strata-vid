@@ -17,22 +17,22 @@ jobs:
   ci:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v7
-    - uses: actions/setup-node@v7
-      with:
-        node-version: 26.x
-        cache: npm
-    - run: npm ci
-    - run: npm run build
-    - env:
-        NODE_OPTIONS: --max-old-space-size=2048
-      run: npm run test:coverage
-    - run: npm run test:integration
-    - run: npx playwright install --with-deps chromium
-    - run: npm run test:visual
-    - name: Upload changed screenshots
-      if: failure()
-      uses: actions/upload-artifact@v7
-      with:
-        name: visual-diffs
-        path: tests/visual/output/
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26.x
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - env:
+          NODE_OPTIONS: --max-old-space-size=2048
+        run: npm run test:coverage
+      - run: npm run test:integration
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:visual
+      - name: Upload changed screenshots
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: visual-diffs
+          path: tests/visual/output/

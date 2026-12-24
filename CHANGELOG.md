@@ -8,6 +8,10 @@ changed the plan, then bullets naming each file or folder touched and what chang
 files and call out corrections to earlier claims. Plain prose. Do not rewrite older entries except to fix
 a factual error. Work before 2026-11-12 is in the git history only.
 
+## 2026-12-24: one CI job per PR
+
+- `.github/workflows/ci.yml`: one Linux job on Node 26 replaces the separate jobs and Node version matrix.
+
 ## 2026-11-23
 
 **Library rows drag onto the timeline from the keyboard** (branch `claude/project-thread-3drc3w`).

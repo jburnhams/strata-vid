@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Browser-based video editor for stitching run videos with GPX data",
   "engines": {
-    "node": ">=26.0.0"
+    "node": ">=26"
   },
   "scripts": {
     "dev": "vite",

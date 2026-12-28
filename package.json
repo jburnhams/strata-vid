@@ -25,9 +25,9 @@
     "@types/geojson": "^7946.0.16",
     "@we-gold/gpxjs": "^1.2.1",
     "clsx": "^2.1.1",
-    "immer": "^11.2.20",
+    "immer": "^11.2.26",
     "leaflet": "^1.9.4",
-    "lucide-react": "^1.95.0",
+    "lucide-react": "^1.96.0",
     "mediabunny": "^1.66.8",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -64,7 +64,7 @@
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.1.2",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "worker-timers": "^8.0.36",
     "xmldom-qsa": "^1.1.3"
   }
